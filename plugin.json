@@ -1,0 +1,17 @@
+{
+  "name": "mfg-shift-handover-production-log",
+  "displayName": "Chuẩn hóa Nhật ký sản xuất và biên bản giao ca giữa các kíp vận hành",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mfg-shift-handover-production-log",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Chuẩn hóa Nhật ký sản xuất và biên bản giao ca giữa các kíp vận hành - Thiết kế biểu mẫu Nhật ký sản xuất và quy trình giao ca chuẩn giữa các kíp | AI Skill Sản xuất & ISO",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mfg-shift-handover-production-log cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mfg-shift-handover-production-log"
+  ]
+}
